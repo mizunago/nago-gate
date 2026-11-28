@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generatedAt": "2026-11-28T10:40:58.914Z",
+ "generatedAt": "2026-11-28T21:45:53.007Z",
  "tiers": [
   {
    "id": "supporter",
@@ -206,7 +206,8 @@
     "735cbfafc8ccacc33f312d8c852c77aa2aa8ef902c1cfeee9d12ebf6135ef100": 1,
     "0e137862455c69c45f42fc9abbb79abf085f2cda6759587daecb4b893c802dd6": 1,
     "8f827e48e14efe26463ecde7db689732e0c143582c0419514645a826e4f729a6": 1,
-    "fdc08c13d4d57be150927530c9ac8d6ec3c770cf14d8c5b5f98b3848bdc557ed": 1
+    "fdc08c13d4d57be150927530c9ac8d6ec3c770cf14d8c5b5f98b3848bdc557ed": 1,
+    "940d468bbea47b6d28b8185fec6e95539b6c79ea9528dec8610997c60ae252b0": 1
    }
   }
  ]
