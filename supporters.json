@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generatedAt": "2026-12-01T01:35:56.611Z",
+ "generatedAt": "2026-12-03T17:14:40.032Z",
  "tiers": [
   {
    "id": "supporter",
@@ -87,7 +87,8 @@
     "78e51949c2bc77edd20e45040e67cd8e2ce6011b0afd333f9bfe14095a189328": 1,
     "fdc08c13d4d57be150927530c9ac8d6ec3c770cf14d8c5b5f98b3848bdc557ed": 1,
     "8cc3ffae4770e488b004788985f98da0ddb1fd647323c02f0b02a49c99d435c1": 1,
-    "c416377fda1f1915f758c084b9fa8be20e4607a4bb53e6f3f79935fd052ec7ce": 1
+    "c416377fda1f1915f758c084b9fa8be20e4607a4bb53e6f3f79935fd052ec7ce": 1,
+    "160031be94775db247102627e97dca4b4f01a5d547dfc3566ebd7742dd5da69a": 1
    },
    "members": {
     "d17fd587c8cebb6d8340c35fa68922fc890e57873befdc31aa4e508a029300aa": 1,
